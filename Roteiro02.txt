@@ -1,0 +1,60 @@
+ROTEIRO:
+
+============================================================================================================
+
+- INTRODUÇÃO "A IA vai tirar meu emprego. Será?"
+
+f1: Bom dia a todos. Convido vocês hoje a pensar e refletir em um cenário muito recorrente na vida dos trabalhadores atualmente... Seguinte
+
+f2: Imagine seu pai, acordando cedo em uma segunda feira qualquer, tomando seu café, indo para seu trabalho, e ao chegar lá, liga seu computador, abre seu e-mail e vê uma mensagem de seu superior, que diz: "Nova ferramenta de IA esta sendo implementada hoje no seu setor". E a sua obrigação como profissional diante dessa informação é  aprender a usar essa nova ferramenta e se adaptar a esse novo cenário para não ficar para trás... Ou uma situação pior, porem muito comum é, ao chegar no seu trabalho e receber a seguinte noticia: "Obrigado pelos serviços, mas você esta sendo demitido, surgiu uma nova ferramenta de IA que faz o mesmo que você muito mais rápido e precisamente, e o melhor, com baixo custo"
+
+f3: Tente se colocar no lugar dessas pessoas, muitas vezes dependentes de seu emprego, que trabalham todos os dias pra trazer sustento a sua família, alimentar seus filhos e esposa... 1.13
+
+f4: É chocante, infelizmente. Diante desse cenário surge pensamentos como: "Será que serei substituído por uma Inteligência Artificial?", "Vou perder meu emprego?"
+
+f5: Mas o ponto principal não esta na tecnologia. E sim em como cada profissional decide reagir diante dela. 
+
+============================================================================================================
+
+- SLIDE 01 "IA vs Humano: qual a diferença?"
+
+f1: Você mesmo já pensou nisso... ou pensa... ou ainda vai pensar em algum momento. Eu garanto.
+
+f2: Porque sempre que surge uma nova tecnologia... a reação natural do ser humano ter medo, foi assim com o trator no campo, com o computador no escritório... e agora com a IA.
+
+f4: Hoje, ferramentas de IA conseguem escrever textos e responder perguntas em segundos... escrever textos…
+gerar imagens... analisar dados... criar relatórios... resolver problemas simples... Ou seja... tarefas que antes levavam horas, hoje são feitas em minutos, substituindo profissionais.
+
+f5: Um exemplo real é o movimento Dublagem Viva. Uma campanha de dubladores brasileiros e internacionais que busca proteger a dublagem humana do avanço da inteligência artificial. Já existe preocupação com vozes sendo reproduzidas sem autorização ou valorização do profissional. Ou seja... não é sobre o futuro. É algo que já está impactando o mercado hoje. A mudança já começou.
+
+f5: Mas tem algo que a IA ainda não consegue fazer. Ela não tem curiosidade... não tem ambição... não tem o desejo de evoluir... Ela não tem um motivo pra acordar todos os dias e buscar ser melhor. Porque isso... ainda é humano. Isso é nosso.
+
+============================================================================================================
+
+- SLIDE 02 "O risco não é a IA. É ficar parado."
+
+f1: Mas eu quero te mostrar uma outra forma de olhar pra isso. Porque talvez... esse pensamento esteja errado. (pausa)
+
+f2: A IA não é um monstro. É uma ferramenta. O martelo não constrói a casa sozinho, mas o carpinteiro que usa o martelo é infinitamente mais produtivo que aquele que tenta bater o prego com a mão.
+
+f3: Pensem nos lenhadores. Um usa o machado de ferro, o método que ele sempre usou. O outro pegou uma motosserra. Quem vai entregar mais lenha ao final do dia? Qual deles o dono da fazenda vai querer manter?
+
+f4: O problema não é a motosserra. É o lenhador que olha para ela e diz: 'Eu não preciso disso, eu sempre fiz assim'. No mercado atual, quem domina a ferramenta se torna valioso. O perigo não é o software; o perigo é você se tornar obsoleto por escolha própria.
+
+============================================================================================================
+
+- SLIDE 03 "A IA não vai tirar seu emprego. Mas alguém usando IA pode."
+
+f1: Essa é a frase que eu quero que vocês levem para casa. A IA não vai ocupar sua cadeira sozinha. Mas o colega que aprendeu a 'pilotar' essa tecnologia enquanto você reclamava dela... esse sim vai ocupar.
+
+f2: Imagine um analista que leva 5 horas para fazer um relatório no Excel. Ao lado dele, um jovem usa IA para cruzar os dados em 30 segundos. O que o segundo analista faz com as 4 horas e meia que sobraram? Ele pensa. Ele cria estratégia. Ele gera lucro. 
+
+f3: O mercado não vai escolher o mais esforçado mecanicamente, vai escolher o mais eficiente tecnologicamente.
+
+============================================================================================================  
+
+- SLIDE 04 "Sua oportinidade"
+
+f1: Para encerrar, voltemos à pergunta: A IA vai tirar seu emprego? Se o seu trabalho for repetir processos como uma máquina, lamento dizer... talvez sim. Mas se voce decidir aprender, buscar evoluir e se desenvolver como profissional a novos cenarios, acompanhar o desenvolvimento do mercado de trabalho e ser alguem que usa a tecnologia ao seu favor, a ia nao sera um problema, ela sera um grande diferencial para voce.
+
+f2: Não tenham medo da evolução, pois ela é invevitavel. Tenham pressa em aprender e se adptarem a novos cenarios. O futuro não pertence às IAs, ele pertence aos humanos que não têm medo de segurar a motosserra. Muito obrigado!
